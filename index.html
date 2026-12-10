@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lakshay Kumar | Data Analyst Portfolio</title>
+<meta name="description" content="Portfolio of Lakshay Kumar, MBA student and aspiring Data Analyst skilled in Excel, Power BI, Python and MySQL.">
+<style>
+:root{
+ --bg:#08111f;--panel:#101e31;--text:#edf5ff;--muted:#a8b7ca;
+ --accent:#35d6d0;--accent2:#6aa9ff;--line:#263950;
+}
+.light{
+ --bg:#f3f7fc;--panel:#fff;--text:#102039;--muted:#53657b;
+ --accent:#008f91;--accent2:#2869c7;--line:#dce5ef;
+}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);
+ color:var(--text);line-height:1.7;transition:.3s}
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);
+ border-bottom:1px solid var(--line);padding:15px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-weight:800;font-size:21px;color:var(--accent)}
+.navlinks{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.navlinks a{font-size:13px;color:var(--muted)}
+.navlinks a:hover{color:var(--accent)}
+.toggle,.btn{border:1px solid var(--accent);padding:9px 15px;
+ border-radius:8px;background:transparent;color:var(--text);cursor:pointer}
+.hero{min-height:590px;display:flex;align-items:center;padding:90px 0}
+.eyebrow{color:var(--accent);letter-spacing:3px;text-transform:uppercase;
+ font-size:12px;font-weight:700}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:20px 0}
+.gradient{background:linear-gradient(90deg,var(--accent),var(--accent2))
+-webkit-background-clip:text;color:transparent}
+.hero p{max-width:650px;color:var(--muted);font-size:17px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn.primary{background:var(--accent);color:#071421;font-weight:700}
+section{padding:75px 0}
+.section-title{font-size:34px;margin-bottom:12px}
+.section-sub{color:var(--muted);margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;
+ padding:24px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--accent)}
+.card h3{margin-bottom:10px}
+.card p,.muted{color:var(--muted);font-size:14px}
+.tag{display:inline-block;padding:5px 10px;border-radius:20px;
+ background:rgba(53,214,208,.12);color:var(--accent);
+ font-size:12px;margin:5px 4px 0 0}
+.skills-filter{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}
+.filter{padding:8px 15px;border:1px solid var(--line);border-radius:20px;
+ background:var(--panel);color:var(--text);cursor:pointer}
+.filter.active{background:var(--accent);color:#071421}
+.skill{display:flex;justify-content:space-between;gap:10px;
+ border-bottom:1px solid var(--line);padding:12px 0}
+.skill span:last-child{color:var(--accent);font-size:13px}
+.timeline{border-left:2px solid var(--accent);padding-left:25px}
+.timeline .card{margin-bottom:20px}
+.contact{text-align:center;background:var(--panel);border-radius:20px;padding:40px}
+footer{text-align:center;color:var(--muted);padding:30px;border-top:1px solid var(--line)}
+.reveal{animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){
+ .nav{align-items:flex-start;flex-direction:column}
+ .navlinks{gap:12px}
+ .hero{min-height:500px}
+ section{padding:55px 0}
+}
+</style>
+</head>
+<body>
+<nav>
+ <div class="container nav">
+  <a class="logo" href="#home">LK<span class="gradient">.</span></a>
+  <div class="navlinks">
+   <a href="#about">About</a><a href="#skills">Skills</a>
+   <a href="#projects">Projects</a><a href="#experience">Experience</a>
+   <a href="#education">Education</a><a href="#contact">Contact</a>
+   <button class="toggle" onclick="document.body.classList.toggle('light')">☼ Theme</button>
+  </div>
+ </div>
+</nav>
+
+<header class="container hero" id="home">
+ <div class="reveal">
+  <div class="eyebrow">MBA Student · Aspiring Data Analyst</div>
+  <h1>Hi, I'm Lakshay<br><span class="gradient">Kumar.</span></h1>
+  <p>I enjoy working with data, exploring insights and turning information
+  into meaningful business decisions. I am building my skills in data
+  analytics, visualization and business intelligence.</p>
+  <div class="actions">
+   <a class="btn primary" href="#projects">Explore My Work ↗</a>
+   <a class="btn" href="#contact">Get In Touch</a>
+  </div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="container">
+  <div class="eyebrow">Introduction</div>
+  <h2 class="section-title">About Me</h2>
+  <p class="section-sub">Curious mind. Analytical approach. Continuous learning.</p>
+  <div class="card">
+   <p>I am an MBA student at SGT University with a B.Com (Honours)
+   background and a strong interest in Data Analytics and Business Analysis.
+   I have developed working knowledge of Excel, Power BI, Python and MySQL.
+   My academic research projects have helped me explore consumer behaviour
+   and the impact of artificial intelligence in banking. I am eager to apply
+   analytical thinking and technical skills to practical business problems.</p>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="container">
+  <div class="eyebrow">What I Work With</div>
+  <h2 class="section-title">Technical Skills</h2>
+  <p class="section-sub">Tools and technologies I have been learning and using.</p>
+  <div class="skills-filter">
+   <button class="filter active" onclick="filterSkills('all',this)">All</button>
+   <button class="filter" onclick="filterSkills('analytics',this)">Analytics</button>
+   <button class="filter" onclick="filterSkills('programming',this)">Programming</button>
+   <button class="filter" onclick="filterSkills('office',this)">Office Tools</button>
+  </div>
+  <div class="grid" id="skillGrid">
+   <div class="card skill-card" data-type="analytics"><h3>Power BI</h3><p>Business intelligence and reporting</p><span class="tag">Intermediate</span></div>
+   <div class="card skill-card" data-type="analytics"><h3>Microsoft Excel</h3><p>Data handling and analysis</p><span class="tag">Intermediate</span></div>
+   <div class="card skill-card" data-type="analytics"><h3>MySQL</h3><p>Database queries and management</p><span class="tag">Intermediate</span></div>
+   <div class="card skill-card" data-type="programming"><h3>Python</h3><p>Data analysis and programming</p><span class="tag">Intermediate</span></div>
+   <div class="card skill-card" data-type="programming"><h3>NumPy & Pandas</h3><p>Working with data and arrays</p></div>
+   <div class="card skill-card" data-type="programming"><h3>Matplotlib</h3><p>Data visualization</p></div>
+   <div class="card skill-card" data-type="programming"><h3>VBA & Tkinter</h3><p>Programming and basic interfaces</p></div>
+   <div class="card skill-card" data-type="analytics"><h3>DAX</h3><p>Power BI calculations</p></div>
+   <div class="card skill-card" data-type="office"><h3>MS Word & PowerPoint</h3><p>Documentation and presentations</p><span class="tag">Advanced</span></div>
+   <div class="card skill-card" data-type="office"><h3>Google Sheets</h3><p>Spreadsheet collaboration</p></div>
+   <div class="card skill-card" data-type="office"><h3>Tally</h3><p>Accounting software</p><span class="tag">Basic</span></div>
+   <div class="card skill-card" data-type="analytics"><h3>Data Visualization</h3><p>Presenting insights clearly</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="container">
+  <div class="eyebrow">Academic Work</div>
+  <h2 class="section-title">Featured Projects</h2>
+  <p class="section-sub">Research projects exploring business and technology.</p>
+  <div class="grid">
+   <article class="card">
+    <span class="tag">Consumer Research</span>
+    <h3 style="margin-top:15px">Consumer Buying Behaviour Towards Online Shopping</h3>
+    <p>This academic research explores consumer expectations, market
+    requirements and buying behaviour in online shopping.</p>
+    <p style="margin-top:15px"><b>Tools:</b> Excel, MS Word, Power BI</p>
+   </article>
+   <article class="card">
+    <span class="tag">Technology & Banking</span>
+    <h3 style="margin-top:15px">Impact of AI on Banking Sector</h3>
+    <p>An academic research project examining the impact of artificial
+    intelligence on the banking sector.</p>
+    <p style="margin-top:15px"><b>Tools:</b> Excel, MS Word, Power BI</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="eyebrow">Professional Exposure</div>
+  <h2 class="section-title">Internship Experience</h2>
+  <div class="timeline">
+   <div class="card">
+    <h3>Digital Marketing Intern</h3>
+    <p><b>InterTech Pvt. Ltd.</b> · 2 Months</p>
+    <p class="muted">Internship experience in a digital marketing environment.</p>
+   </div>
+   <div class="card">
+    <h3>Human Resource Management Intern</h3>
+    <p><b>InterTech Pvt. Ltd.</b> · 2 Months</p>
+    <p class="muted">Internship exposure to the human resource management function.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="education">
+ <div class="container">
+  <div class="eyebrow">Academic Background</div>
+  <h2 class="section-title">Education & Certifications</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>MBA</h3><p>SGT University</p>
+    <span class="tag">Pursuing · Expected 2028</span>
+   </div>
+   <div class="card">
+    <h3>B.Com (Honours)</h3><p>SGT University</p>
+    <span class="tag">2026</span>
+   </div>
+   <div class="card">
+    <h3>Data Analytics Course</h3>
+    <p>Zillionsoftech</p><span class="tag">Completed</span>
+   </div>
+   <div class="card">
+    <h3>Excel Certification</h3>
+    <p>SGT University</p><span class="tag">Completed</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="strengths">
+ <div class="container">
+  <div class="eyebrow">Beyond Technical Skills</div>
+  <h2 class="section-title">Strengths & Communication</h2>
+  <div class="card">
+   <span class="tag">Communication</span><span class="tag">Teamwork</span>
+   <span class="tag">Problem-Solving</span><span class="tag">Time Management</span>
+   <span class="tag">Adaptability</span><span class="tag">Presentation Skills</span>
+   <p style="margin-top:18px">I have participated in classroom presentations and group
+   discussions, developing analytical thinking, decision-making and collaboration.</p>
+   <p style="margin-top:12px"><b>Languages:</b> Hindi · English (Basic proficiency)</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="contact">
+   <div class="eyebrow">Let's Connect</div>
+   <h2 class="section-title">Have an opportunity or idea?</h2>
+   <p class="muted">I would be happy to connect and discuss data analytics,
+   business analysis and learning opportunities.</p>
+   <div class="actions" style="justify-content:center">
+    <a class="btn primary" href="mailto:lakshaykumar20054@gmail.com">Send an Email</a>
+    <a class="btn" href="tel:+919817340308">Call Me</a>
+    <button class="btn" onclick="navigator.clipboard.writeText('lakshaykumar20054@gmail.com').then(()=>alert('Email copied!'))">Copy Email</button>
+   </div>
+   <p style="margin-top:22px;color:var(--muted)">Rewari, Haryana, India</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <p>© <span id="year"></span> Lakshay Kumar · Designed with purpose and curiosity.</p>
+ <a href="#home" style="color:var(--accent)">Back to top ↑</a>
+</footer>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function filterSkills(type,button){
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');
+ document.querySelectorAll('.skill-card').forEach(card=>{
+  card.style.display=(type==='all'||card.dataset.type===type)?'block':'none';
+ });
+}
+</script>
+</body>
+</html>
